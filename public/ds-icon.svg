@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradDS" x1="0" y1="0" x2="64" y2="64">
+      <stop offset="0%" stop-color="#7B61FF"/>
+      <stop offset="100%" stop-color="#5A3BFF"/>
+    </linearGradient>
+
+    <filter id="glowDS" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#gradDS)"/>
+
+  <!-- DS Text -->
+  <text 
+    x="50%" 
+    y="52%" 
+    text-anchor="middle" 
+    fill="white" 
+    font-size="24" 
+    font-family="Inter, Arial, sans-serif" 
+    font-weight="600"
+    dominant-baseline="middle"
+    filter="url(#glowDS)">
+    DS
+  </text>
+</svg>

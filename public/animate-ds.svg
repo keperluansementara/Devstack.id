@@ -1,0 +1,44 @@
+<svg width="80" height="80" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradAnim" x1="0" y1="0" x2="64" y2="64">
+      <stop offset="0%" stop-color="#7B61FF"/>
+      <stop offset="100%" stop-color="#5A3BFF"/>
+    </linearGradient>
+
+    <filter id="glowAnim">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .pulse {
+      animation: pulse 2.5s infinite ease-in-out;
+      transform-origin: center;
+    }
+
+    .hover:hover {
+      filter: url(#glowAnim);
+      transform: scale(1.08);
+      transition: all 0.3s ease;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.05); opacity: 0.85; }
+    }
+  </style>
+
+  <!-- Background -->
+  <rect class="pulse hover" x="4" y="4" width="56" height="56" rx="14" fill="url(#gradAnim)"/>
+
+  <!-- Icon -->
+  <g class="hover">
+    <path d="M26 22L18 32L26 42" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M38 22L46 32L38 42" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M30 44L34 20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

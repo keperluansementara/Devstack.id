@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Opsional: Untuk membuat smooth scroll berfungsi dengan baik */
+html {
+  scroll-behavior: smooth;
+}
